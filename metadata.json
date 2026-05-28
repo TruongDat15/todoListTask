@@ -1,0 +1,6 @@
+{
+  "name": "Task & Productivity Tracker",
+  "description": "Ứng dụng quản lý công việc hằng ngày, theo dõi thói quen và phân tích năng suất cá nhân phong cách tối giản, hiện đại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
